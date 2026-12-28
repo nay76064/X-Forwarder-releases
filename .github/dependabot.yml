@@ -1,0 +1,12 @@
+version: 2
+
+# Keeps SHA-pinned workflow actions fresh.
+
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
