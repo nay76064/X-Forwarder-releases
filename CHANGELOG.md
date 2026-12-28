@@ -28,3 +28,7 @@ Rules the release workflow enforces (it fails the tag otherwise):
   guidance; boot receiver and optional keep-alive foreground service.
 - Privacy mode, encrypted secrets at rest, encrypted config export/import, and
   scheduled log/outbox pruning.
+
+### Notes
+
+- APK SHA-256: `aa0feffc7bc171472c9e134c004bd2d1ca9dfed00af9166860f42018a1f15b4f`
