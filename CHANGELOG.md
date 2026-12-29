@@ -15,6 +15,24 @@ Rules the release workflow enforces (it fails the tag otherwise):
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-30
+
+### Fixed
+
+- Fixed forwarded SMS staying stuck in Pending on Android 11 and older:
+  expedited delivery workers now provide the required foreground notification,
+  and queued outbox rows are rescheduled automatically on app start or update.
+- Fixed Telegram setup and delivery edge cases: trailing whitespace in bot
+  tokens and chat IDs is trimmed, chat auto-detect recognizes membership and
+  channel updates, invalid tokens are rejected without leaking into errors, and
+  "chat not found" errors include actionable guidance.
+- Debug builds now fall back to a supported local JDK when the default Java is
+  newer than Gradle 8.13 supports.
+
+### Notes
+
+- APK SHA-256: `d2cc3b5f977397f2c6e6ff0aed2dfed36f39317d3ad4b4f832a97e689c0d26e2`
+
 ## [1.0.0] - 2026-12-28
 
 ### Added
