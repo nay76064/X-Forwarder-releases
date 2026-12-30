@@ -15,6 +15,13 @@ Rules the release workflow enforces (it fails the tag otherwise):
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-30
+
+### Added
+
+- English and Burmese language support across the app, with an in-app language switcher in Settings.
+- Localized screens, setup and OEM guidance, user manual, notifications, and date/time formatting.
+
 ## [1.0.1] - 2026-12-30
 
 ### Fixed
