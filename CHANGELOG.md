@@ -15,6 +15,16 @@ Rules the release workflow enforces (it fails the tag otherwise):
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-31
+
+### Added
+
+- Expanded the in-app user manual with clickable links, updated troubleshooting steps, and matching English and Burmese content.
+
+### Fixed
+
+- Fixed responsive layout issues across chips, status labels, forms, bottom navigation, and the Logs header so long translations and narrow screens no longer squeeze, overlap, or truncate controls.
+
 ## [1.1.0] - 2026-12-30
 
 ### Added
